@@ -46,7 +46,7 @@ const rows = [
   {
     label: "Bank-grade security",
     debt: "SOC 2 Type II, 256-bit encryption",
-    other: "Varies — often unspecified",
+    other: "Varies - often unspecified",
     debtBool: true,
     otherBool: false,
   },
@@ -54,28 +54,28 @@ const rows = [
 
 export default function Comparison() {
   return (
-    <section id="compare" className="relative py-20 sm:py-28 md:py-36">
+    <section id="compare" className="relative py-10 lg:py-12">
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
         <div className="absolute right-1/4 top-1/3 h-[500px] w-[500px] rounded-full bg-gold-glow/[0.06] blur-3xl" />
       </div>
 
-      <div className="mx-auto max-w-6xl px-5 lg:px-8">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto" data-reveal>
           <div className="inline-flex items-center gap-2 rounded-full glass px-3 py-1.5 text-xs text-ink-dim ring-1 ring-[#0a1230]/5">
             <span className="h-1.5 w-1.5 rounded-full bg-azure-glow" /> Why DebtCares is different
           </div>
-          <h2 className="h-display mt-6 text-balance text-3xl sm:text-4xl md:text-6xl">
+          <h2 className="h-display mt-4 text-balance text-3xl sm:text-4xl md:text-6xl">
             Not just better.{" "}
             <span className="gradient-text">A different category.</span>
           </h2>
-          <p className="mt-6 text-lg leading-relaxed text-ink-dim">
+          <p className="mt-5 text-lg leading-relaxed text-ink-dim">
             Most debt firms operate on call-center scripts from 2003. DebtCares
-            is built like a fintech — modern, transparent, and obsessively
+            is built like a fintech - modern, transparent, and obsessively
             focused on outcomes.
           </p>
         </div>
 
-        <div className="mt-16 overflow-hidden rounded-3xl glass-strong" data-reveal>
+        <div className="mt-10 lg:mt-12 overflow-hidden rounded-3xl glass-strong" data-reveal>
           {/* Header */}
           <div className="grid grid-cols-12 items-stretch border-b border-[#0a1230]/5">
             <div className="col-span-12 md:col-span-4 px-5 md:px-6 py-5 md:py-6 text-xs uppercase tracking-[0.2em] text-ink-dim">

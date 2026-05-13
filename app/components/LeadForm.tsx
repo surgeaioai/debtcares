@@ -83,26 +83,26 @@ export default function LeadForm() {
   const handleBack = () => setStep((s) => Math.max(0, s - 1));
 
   return (
-    <section id="demo" className="relative py-20 sm:py-28 md:py-36 overflow-hidden">
+    <section id="demo" className="relative py-14 lg:py-16 overflow-hidden">
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
         <div className="absolute left-1/2 top-1/2 h-[700px] w-[700px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-emerald-glow/[0.06] blur-3xl" />
         <div className="absolute right-0 top-1/4 h-[400px] w-[400px] rounded-full bg-azure-glow/[0.05] blur-3xl" />
       </div>
 
-      <div className="mx-auto max-w-6xl px-5 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
-          {/* Left — pitch */}
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+          {/* Left - pitch */}
           <div className="lg:col-span-5 lg:sticky lg:top-32" data-reveal>
             <div className="inline-flex items-center gap-2 rounded-full glass px-3 py-1.5 text-xs text-ink-dim ring-1 ring-[#0a1230]/5">
               <span className="h-1.5 w-1.5 rounded-full bg-emerald-glow" /> Free debt demo
             </div>
-            <h2 className="h-display mt-6 text-balance text-3xl sm:text-4xl md:text-6xl">
+            <h2 className="h-display mt-4 text-balance text-3xl sm:text-4xl md:text-6xl">
               Your plan is{" "}
               <span className="gradient-text">90 seconds away.</span>
             </h2>
-            <p className="mt-6 text-lg leading-relaxed text-ink-dim">
+            <p className="mt-5 text-lg leading-relaxed text-ink-dim">
               Answer four quick questions. We&apos;ll model your debt, project
-              your savings, and connect you with a certified specialist —
+              your savings, and connect you with a certified specialist -
               free, with zero obligation.
             </p>
 
@@ -135,7 +135,7 @@ export default function LeadForm() {
             </div>
           </div>
 
-          {/* Right — form */}
+          {/* Right - form */}
           <div className="lg:col-span-7" data-reveal data-reveal-delay="120">
             <div className="relative overflow-hidden rounded-[24px] sm:rounded-[28px] glass-strong p-1.5 sm:p-2">
               <div className="rounded-[20px] sm:rounded-[22px] bg-white p-5 sm:p-6 md:p-9">

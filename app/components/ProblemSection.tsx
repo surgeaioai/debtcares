@@ -12,7 +12,7 @@ const problems = [
   {
     icon: Phone,
     title: "Collection calls every single day?",
-    body: "Once you enroll with DebtCares, our power-of-attorney protections route collectors to our team — so the harassment stops within days, not months.",
+    body: "Once you enroll with DebtCares, our power-of-attorney protections route collectors to our team - so the harassment stops within days, not months.",
     stat: "≤72h",
     statLabel: "average call-volume drop",
     accent: "from-azure-glow/20 via-azure-glow/5 to-transparent",
@@ -28,7 +28,7 @@ const problems = [
   {
     icon: Mail,
     title: "Settlement letters piling up?",
-    body: "Every offer has a counter-offer. We translate the legalese, weigh the trade-offs, and respond on your behalf — strategically, never reactively.",
+    body: "Every offer has a counter-offer. We translate the legalese, weigh the trade-offs, and respond on your behalf - strategically, never reactively.",
     stat: "1 in 4",
     statLabel: "settlements close below initial offer",
     accent: "from-emerald-glow/20 via-azure-glow/5 to-transparent",
@@ -36,7 +36,7 @@ const problems = [
   {
     icon: Bolt,
     title: "Living paycheck to paycheck?",
-    body: "We model your real cash-flow — not the bank's — and design a single monthly payment you can actually afford while debt drops month over month.",
+    body: "We model your real cash-flow - not the bank's - and design a single monthly payment you can actually afford while debt drops month over month.",
     stat: "$487",
     statLabel: "avg. monthly cash-flow recovered",
     accent: "from-azure-glow/20 via-gold-glow/5 to-transparent",
@@ -53,23 +53,23 @@ const problems = [
 
 export default function ProblemSection() {
   return (
-    <section className="relative py-16 sm:py-28 md:py-36" id="problem">
-      <div className="mx-auto max-w-7xl px-5 lg:px-8">
+    <section className="relative py-10 lg:py-12" id="problem">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl" data-reveal>
           <div className="inline-flex items-center gap-2 rounded-full glass px-3 py-1.5 text-xs text-ink-dim ring-1 ring-[#0a1230]/5">
             <span className="h-1.5 w-1.5 rounded-full bg-azure-glow" /> The reality of modern debt
           </div>
-          <h2 className="h-display mt-6 text-balance text-3xl sm:text-4xl md:text-6xl">
+          <h2 className="h-display mt-4 text-balance text-3xl sm:text-4xl md:text-6xl">
             <span className="block">If any of this sounds familiar,</span>
             <span className="gradient-text block">you are not alone.</span>
           </h2>
-          <p className="mt-6 max-w-xl text-lg leading-relaxed text-ink-dim">
-            Debt isn't a character flaw — it's a math problem. The system is designed to keep you
+          <p className="mt-5 max-w-xl text-lg leading-relaxed text-ink-dim">
+            Debt isn't a character flaw - it's a math problem. The system is designed to keep you
             paying. DebtCares re-engineers that math, in your favor.
           </p>
         </div>
 
-        <div className="mt-16 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-12 grid grid-cols-1 gap-5 sm:gap-6 md:grid-cols-2 lg:grid-cols-3">
           {problems.map((p, i) => {
             const Icon = p.icon;
             return (

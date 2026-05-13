@@ -44,24 +44,24 @@ export default function SocialProof() {
   const rating = useCounter(4.9, 1800, active, 1);
 
   return (
-    <section ref={ref} id="proof" className="relative py-20 sm:py-28 md:py-36">
+    <section ref={ref} id="proof" className="relative py-8 lg:py-10">
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
         <div className="absolute left-0 top-1/3 h-[460px] w-[460px] rounded-full bg-emerald-glow/[0.06] blur-3xl" />
         <div className="absolute right-0 bottom-0 h-[420px] w-[420px] rounded-full bg-azure-glow/[0.06] blur-3xl" />
       </div>
 
-      <div className="mx-auto max-w-7xl px-5 lg:px-8">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto" data-reveal>
           <div className="inline-flex items-center gap-2 rounded-full glass px-3 py-1.5 text-xs text-ink-dim ring-1 ring-[#0a1230]/5">
             <span className="h-1.5 w-1.5 rounded-full bg-gold-glow" /> Real outcomes, real people
           </div>
-          <h2 className="h-display mt-6 text-balance text-3xl sm:text-4xl md:text-6xl">
+          <h2 className="h-display mt-4 text-balance text-3xl sm:text-4xl md:text-6xl">
             <span className="block">Millions resolved.</span>
             <span className="gradient-text block">Lives rebuilt.</span>
           </h2>
         </div>
 
-        <div className="mt-16 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-10 lg:mt-12 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-4">
           {[
             {
               icon: HandShield,

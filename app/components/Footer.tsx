@@ -1,40 +1,40 @@
 "use client";
 
 import { useState } from "react";
-import { Logo, ArrowRight, Mail, Phone, Shield } from "./Icons";
+import { Logo, ArrowRight, Mail, Phone, Shield, MapPin } from "./Icons";
 
 const cols = [
   {
     title: "Solutions",
     links: [
-      { label: "Debt Settlement", href: "#solutions" },
-      { label: "Credit Card Relief", href: "#solutions" },
-      { label: "Loan Negotiation", href: "#solutions" },
-      { label: "Collection Protection", href: "#solutions" },
-      { label: "Recovery Planning", href: "#solutions" },
-      { label: "Bankruptcy Alternatives", href: "#solutions" },
+      { label: "Debt Settlement", href: "/#solutions" },
+      { label: "Credit Card Relief", href: "/#solutions" },
+      { label: "Loan Negotiation", href: "/#solutions" },
+      { label: "Collection Protection", href: "/#solutions" },
+      { label: "Recovery Planning", href: "/#solutions" },
+      { label: "Bankruptcy Alternatives", href: "/#solutions" },
     ],
   },
   {
     title: "Company",
     links: [
-      { label: "About DebtCares", href: "#" },
-      { label: "How it works", href: "#process" },
-      { label: "Client results", href: "#proof" },
-      { label: "Careers", href: "#" },
-      { label: "Press", href: "#" },
-      { label: "Contact", href: "#" },
+      { label: "About DebtCares", href: "/#" },
+      { label: "How it works", href: "/#process" },
+      { label: "Client results", href: "/#proof" },
+      { label: "Careers", href: "/#" },
+      { label: "Press", href: "/#" },
+      { label: "Contact", href: "/#" },
     ],
   },
   {
     title: "Resources",
     links: [
-      { label: "Debt Demo", href: "#demo" },
-      { label: "Knowledge Center", href: "#" },
-      { label: "FAQ", href: "#faq" },
-      { label: "Glossary", href: "#" },
-      { label: "Calculators", href: "#" },
-      { label: "Member login", href: "#" },
+      { label: "Debt Demo", href: "/#demo" },
+      { label: "Knowledge Center", href: "/#" },
+      { label: "FAQ", href: "/#faq" },
+      { label: "Glossary", href: "/#" },
+      { label: "Calculators", href: "/#" },
+      { label: "Member login", href: "/#" },
     ],
   },
   {
@@ -78,12 +78,12 @@ export default function Footer() {
   const [subbed, setSubbed] = useState(false);
 
   return (
-    <footer className="relative border-t border-[#0a1230]/5 pt-20 pb-10">
+    <footer className="relative border-t border-[#0a1230]/5 pt-10 lg:pt-12 pb-10">
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
         <div className="absolute left-1/2 top-0 h-[420px] w-[420px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-emerald-glow/[0.06] blur-3xl" />
       </div>
 
-      <div className="mx-auto max-w-7xl px-5 lg:px-8">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Top: brand + newsletter */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16">
           <div className="lg:col-span-5">
@@ -92,19 +92,23 @@ export default function Footer() {
             </a>
             <p className="mt-5 max-w-md text-sm leading-relaxed text-ink-dim">
               The modern debt relief platform. Personalized strategies,
-              transparent pricing, and certified specialists — engineered to
+              transparent pricing, and certified specialists - engineered to
               get you out of debt and back to building.
             </p>
 
             <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-ink-dim">
-              <a href="tel:18005552273" className="inline-flex items-center gap-2 hover:text-ink">
+              <a href="tel:9513241039" className="inline-flex items-center gap-2 hover:text-ink">
                 <Phone width={14} height={14} />
-                1-800-555-CARE
+                951-324-1039
               </a>
-              <a href="mailto:hello@debtcares.com" className="inline-flex items-center gap-2 hover:text-ink">
+              <a href="mailto:Brian@debtcares.com" className="inline-flex items-center gap-2 hover:text-ink">
                 <Mail width={14} height={14} />
-                hello@debtcares.com
+                Brian@debtcares.com
               </a>
+              <span className="inline-flex items-center gap-2">
+                <MapPin width={14} height={14} />
+                144-55, 87th Avenue, Bairwood, NewYork 11435
+              </span>
             </div>
           </div>
 
@@ -137,12 +141,12 @@ export default function Footer() {
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="you@email.com"
-                  className="flex-1 bg-transparent px-4 py-2.5 text-sm text-ink placeholder:text-ink-dim outline-none"
+                  className="flex-1 w-full min-w-0 bg-transparent px-3 sm:px-4 py-2.5 text-sm text-ink placeholder:text-ink-dim outline-none"
                   required
                 />
                 <button
                   type="submit"
-                  className="inline-flex items-center gap-1.5 rounded-full bg-gradient-to-b from-[#3b82f6] to-[#1d4ed8] px-5 py-2.5 text-sm font-semibold text-white shadow-[0_0_30px_-10px_rgba(37,99,235,0.6)] transition hover:brightness-110"
+                  className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-gradient-to-b from-[#3b82f6] to-[#1d4ed8] px-4 sm:px-5 py-2.5 text-sm font-semibold text-white shadow-[0_0_30px_-10px_rgba(37,99,235,0.6)] transition hover:brightness-110"
                 >
                   Subscribe
                   <ArrowRight width={14} height={14} />
@@ -158,7 +162,7 @@ export default function Footer() {
         </div>
 
         {/* Link grid */}
-        <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-8">
+        <div className="mt-12 grid grid-cols-2 md:grid-cols-4 gap-8">
           {cols.map((c) => (
             <div key={c.title}>
               <div className="text-xs uppercase tracking-[0.2em] text-ink-dim">

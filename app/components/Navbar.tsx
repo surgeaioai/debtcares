@@ -15,11 +15,12 @@ export default function Navbar() {
   }, []);
 
   const links = [
-    { href: "#solutions", label: "Services" },
-    { href: "#chaos", label: "Why now" },
-    { href: "#process", label: "How it works" },
-    { href: "#proof", label: "Results" },
-    { href: "#faq", label: "FAQ" },
+    { href: "/#solutions", label: "Services" },
+    { href: "/#calculator", label: "Calculate EMI" },
+    // { href: "/#process", label: "How it works" },
+    // { href: "/#proof", label: "Results" },
+    { href: "/#faq", label: "FAQ" },
+    { href: "/blogs", label: "Blog" },
   ];
 
   return (
@@ -55,17 +56,17 @@ export default function Navbar() {
 
           <div className="flex items-center gap-1.5 sm:gap-2">
             <a
-              href="tel:18005552273"
+              href="tel:9513241039"
               className="hidden rounded-full px-4 py-2 text-sm text-ink-dim transition-colors hover:text-primary xl:inline-flex"
             >
-              1-800-555-2263
+              951-324-1039
             </a>
-            <a
-              href="#demo"
-              className="hidden sm:inline-flex items-center gap-1 sm:gap-1.5 rounded-full bg-gradient-to-b from-[#3b82f6] to-[#1d4ed8] px-3 py-1.5 sm:px-4 sm:py-2 text-[11px] sm:text-sm font-semibold text-white shadow-[0_8px_24px_-10px_rgba(37,99,235,0.6)] ring-1 ring-primary/40 hover:brightness-110 transition"
-            >
-              Free demo <ArrowRight width={14} height={14} />
-            </a>
+           <a
+  href="mailto:Brian@debtcares.com"
+  className="hidden sm:inline-flex items-center gap-1 sm:gap-1.5 rounded-full bg-gradient-to-b from-[#3b82f6] to-[#1d4ed8] px-3 py-1.5 sm:px-4 sm:py-2 text-[11px] sm:text-sm font-semibold text-white shadow-[0_8px_24px_-10px_rgba(37,99,235,0.6)] ring-1 ring-primary/40 hover:brightness-110 transition"
+>
+  Try Demo <ArrowRight width={14} height={14} />
+</a>
             <button
               onClick={() => setOpen((o) => !o)}
               aria-label="Toggle menu"
@@ -82,7 +83,7 @@ export default function Navbar() {
             open ? "max-h-96 opacity-100 mt-3" : "max-h-0 opacity-0"
           }`}
         >
-          <div className="glass-strong rounded-2xl p-4">
+          <div className="bg-white shadow-xl ring-1 ring-[#0a1230]/5 rounded-2xl p-4">
             {links.map((l) => (
               <a
                 key={l.href}

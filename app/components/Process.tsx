@@ -8,7 +8,7 @@ const steps = [
     icon: Brain,
     label: "01",
     title: "Analyze your debt",
-    body: "Our AI scans every account in seconds — APRs, balances, creditor history — to reveal the true cost of your current path.",
+    body: "Our AI scans every account in seconds - APRs, balances, creditor history - to reveal the true cost of your current path.",
     badge: "60 seconds · Soft pull",
   },
   {
@@ -22,7 +22,7 @@ const steps = [
     icon: Scale,
     label: "03",
     title: "Negotiate & reduce",
-    body: "We negotiate directly with each creditor — often slashing balances by 40-60% — while you focus on living your life.",
+    body: "We negotiate directly with each creditor - often slashing balances by 40-60% - while you focus on living your life.",
     badge: "Attorney-reviewed",
   },
   {
@@ -65,7 +65,7 @@ export default function Process() {
           </div>
           <h2 className="h-display mt-6 text-4xl md:text-6xl text-balance">
             From financial stress to{" "}
-            <span className="gradient-text">financial freedom</span> — in four moves.
+            <span className="gradient-text">financial freedom</span> - in four moves.
           </h2>
         </div>
 

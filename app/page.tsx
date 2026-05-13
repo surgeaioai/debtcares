@@ -7,7 +7,6 @@ import ProcessTimeline from "./components/ProcessTimeline";
 import SocialProof from "./components/SocialProof";
 import Testimonials from "./components/Testimonials";
 import Comparison from "./components/Comparison";
-import LeadForm from "./components/LeadForm";
 import FAQ from "./components/FAQ";
 import FinalCTA from "./components/FinalCTA";
 import Footer from "./components/Footer";
@@ -27,7 +26,6 @@ export default function Home() {
         <SocialProof />
         <Testimonials />
         <Comparison />
-        <LeadForm />
         <FAQ />
         <FinalCTA />
       </main>

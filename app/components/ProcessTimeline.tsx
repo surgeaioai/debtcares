@@ -1,28 +1,28 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Brain, Compass, Scale, Sparkle } from "./Icons";
+import { Brain, Compass, Scale, Sparkle, ArrowRight } from "./Icons";
 
 const steps = [
   {
     icon: Brain,
     eyebrow: "Step 01",
     title: "Analyze your debt",
-    body: "A 90-second conversation surfaces every balance, every rate, every creditor — then our model maps the optimal exit.",
+    body: "A 90-second conversation surfaces every balance, every rate, every creditor - then our model maps the optimal exit.",
     meta: ["Soft credit pull", "No score impact", "Encrypted intake"],
   },
   {
     icon: Compass,
     eyebrow: "Step 02",
     title: "Build your strategy",
-    body: "We architect a personalized program — settlement, restructuring, or a hybrid — engineered around your real cash-flow.",
+    body: "We architect a personalized program - settlement, restructuring, or a hybrid - engineered around your real cash-flow.",
     meta: ["Specialist consult", "Cash-flow modeling", "Trade-off review"],
   },
   {
     icon: Scale,
     eyebrow: "Step 03",
     title: "Negotiate & reduce",
-    body: "Certified negotiators handle every creditor, every call, every counteroffer — with full power-of-attorney protection.",
+    body: "Certified negotiators handle every creditor, every call, every counteroffer - with full power-of-attorney protection.",
     meta: ["Attorney-reviewed", "Live progress feed", "FDCPA-shielded"],
   },
   {
@@ -61,7 +61,7 @@ export default function ProcessTimeline() {
     <section
       id="process"
       ref={sectionRef}
-      className="relative band-dark dark-section overflow-hidden py-20 sm:py-28 md:py-40"
+      className="relative band-dark dark-section overflow-hidden py-14 lg:py-16"
     >
       <div aria-hidden className="pointer-events-none absolute inset-0 grid-backdrop-dark opacity-50" />
       <div aria-hidden className="pointer-events-none absolute inset-0">
@@ -69,22 +69,22 @@ export default function ProcessTimeline() {
         <div className="absolute right-0 top-1/4 h-[420px] w-[420px] rounded-full bg-primary/20 blur-3xl anim-float-up" />
       </div>
 
-      <div className="mx-auto max-w-6xl px-5 lg:px-8">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto" data-reveal>
           <div className="inline-flex items-center gap-2 rounded-full glass px-3 py-1.5 text-xs text-ink-dim ring-1 ring-white/5">
             <span className="h-1.5 w-1.5 rounded-full bg-emerald-glow" /> The DebtCares method
           </div>
-          <h2 className="h-display mt-6 text-balance text-3xl sm:text-4xl md:text-6xl">
+          <h2 className="h-display mt-4 text-balance text-3xl sm:text-4xl md:text-6xl">
             A connected journey,{" "}
             <span className="gradient-text">engineered for you.</span>
           </h2>
-          <p className="mt-6 text-lg leading-relaxed text-ink-dim">
+          <p className="mt-5 text-lg leading-relaxed text-ink-dim">
             Four phases. Zero guesswork. Each step is designed to compound the
-            results of the last — so by month twelve, freedom is in sight.
+            results of the last - so by month twelve, freedom is in sight.
           </p>
         </div>
 
-        <div className="relative mt-20">
+        <div className="relative mt-12 lg:mt-16">
           {/* Vertical track (desktop) */}
           <div
             aria-hidden
@@ -107,7 +107,7 @@ export default function ProcessTimeline() {
             style={{ height: `${progress * 100}%` }}
           />
 
-          <ol className="relative space-y-14 md:space-y-24">
+          <ol className="relative space-y-10 lg:space-y-16">
             {steps.map((s, i) => {
               const Icon = s.icon;
               const isActive = i <= active;
@@ -187,7 +187,7 @@ export default function ProcessTimeline() {
                           0{i + 1} / 04
                         </span>
                       </div>
-                      <div className="relative mt-6 grid grid-cols-3 gap-3 text-[11px] text-ink-dim">
+                      <div className="relative mt-6 grid grid-cols-3 gap-2 sm:gap-3 text-[9px] sm:text-[11px] text-ink-dim">
                         {[
                           { l: "Touchpoints", v: ["8", "14", "22", "31"][i] },
                           { l: "Days", v: ["1", "5", "60-180", "24mo"][i] },
@@ -195,12 +195,12 @@ export default function ProcessTimeline() {
                         ].map((m) => (
                           <div
                             key={m.l}
-                            className="rounded-xl bg-white/[0.03] p-3 ring-1 ring-white/5"
+                            className="rounded-xl bg-white/[0.03] p-2 sm:p-3 ring-1 ring-white/5"
                           >
-                            <div className="text-ink text-base font-semibold tabular">
+                            <div className="text-ink text-sm sm:text-base font-semibold tabular">
                               {m.v}
                             </div>
-                            <div className="mt-0.5 uppercase tracking-widest">{m.l}</div>
+                            <div className="mt-0.5 uppercase tracking-normal sm:tracking-widest overflow-hidden text-ellipsis">{m.l}</div>
                           </div>
                         ))}
                       </div>
@@ -210,6 +210,11 @@ export default function ProcessTimeline() {
               );
             })}
           </ol>
+          <div className="mt-12 lg:mt-16 text-center" data-reveal>
+            <a href="/#calculator" className="btn-primary">
+              Calculate Your Savings <ArrowRight width={16} height={16} />
+            </a>
+          </div>
         </div>
       </div>
     </section>

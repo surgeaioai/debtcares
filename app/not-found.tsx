@@ -15,7 +15,7 @@ export default function NotFound() {
           <span className="gradient-text block">Let&apos;s get you back.</span>
         </h1>
         <p className="mt-5 text-ink-dim">
-          The page you&apos;re looking for doesn&apos;t exist anymore — but
+          The page you&apos;re looking for doesn&apos;t exist anymore - but
           your path to financial freedom still does.
         </p>
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">

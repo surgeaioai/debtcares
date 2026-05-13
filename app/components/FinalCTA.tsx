@@ -2,8 +2,8 @@ import { ArrowRight, Phone2 } from "./Icons";
 
 export default function FinalCTA() {
   return (
-    <section className="relative dark-section py-20 sm:py-32 md:py-44">
-      <div className="mx-auto max-w-6xl px-5 lg:px-8">
+    <section className="relative dark-section py-14 lg:py-16">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="relative overflow-hidden rounded-[36px] dark-section bg-gradient-to-b from-[#1e40af] to-[#0f172a] text-white ring-1 ring-white/10 p-6 sm:p-10 md:p-20 shadow-[0_40px_120px_-40px_rgba(37,99,235,0.55)]">
           {/* Animated backdrop */}
           <div aria-hidden className="pointer-events-none absolute inset-0">
@@ -24,17 +24,17 @@ export default function FinalCTA() {
               </span>
               Specialists available now
             </div>
-            <h2 className="h-display mt-8 text-balance text-4xl sm:text-5xl md:text-7xl lg:text-[5rem]">
+            <h2 className="h-display mt-4 text-balance text-4xl sm:text-5xl md:text-7xl lg:text-[5rem]">
               <span className="block">You&apos;re one decision away</span>
               <span className="gradient-text block">from financial freedom.</span>
             </h2>
-            <p className="mt-7 mx-auto max-w-2xl text-lg leading-relaxed text-ink-dim">
+            <p className="mt-5 mx-auto max-w-2xl text-lg leading-relaxed text-ink-dim">
               Tomorrow your debt will still be there. Or it could be the day
-              you started the plan that ends it. Take 90 seconds — your future
+              you started the plan that ends it. Take 90 seconds - your future
               self will thank you.
             </p>
 
-            <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
               <a href="#assessment" className="btn-primary text-base">
                 Start Your Free Debt Assessment
                 <ArrowRight width={16} height={16} />
