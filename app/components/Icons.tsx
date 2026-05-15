@@ -145,6 +145,11 @@ export const Logo = (p: I) => (
       fill="url(#dc-grad)"
       stroke="none"
     />
-    <path d="M9 14h6a3 3 0 0 0 0-6h-6v12" stroke="#04140c" strokeWidth="1.8" fill="none" />
+  </svg>
+);
+export const MapPin = (p: I) => (
+  <svg {...base} {...p}>
+    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+    <circle cx="12" cy="10" r="3" />
   </svg>
 );

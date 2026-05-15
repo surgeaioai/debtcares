@@ -21,7 +21,7 @@ const testimonials: T[] = [
     role: "Single mother of two",
     amount: "$31,420",
     reduced: "57%",
-    body: "I was four months behind on three cards and getting calls before sunrise. DebtCares took the wheel — within weeks the calls stopped, and the team negotiated my biggest balance to less than half. I cried the day my last creditor signed. They gave me my mornings back.",
+    body: "I was four months behind on three cards and getting calls before sunrise. DebtCares took the wheel - within weeks the calls stopped, and the team negotiated my biggest balance to less than half. I cried the day my last creditor signed. They gave me my mornings back.",
     initials: "MR",
     accent: "from-emerald-glow/40 via-azure-glow/20 to-transparent",
   },
@@ -31,7 +31,7 @@ const testimonials: T[] = [
     role: "Veteran, small-business owner",
     amount: "$48,900",
     reduced: "62%",
-    body: "After my deployment, the medical bills compounded into something I couldn't see a way out of. Bankruptcy felt like the only door. My DebtCares specialist showed me a third option I'd never heard of — and 19 months later I'm completely debt-free and rebuilding credit.",
+    body: "After my deployment, the medical bills compounded into something I couldn't see a way out of. Bankruptcy felt like the only door. My DebtCares specialist showed me a third option I'd never heard of - and 19 months later I'm completely debt-free and rebuilding credit.",
     initials: "DO",
     accent: "from-azure-glow/40 via-gold-glow/20 to-transparent",
   },
@@ -41,7 +41,7 @@ const testimonials: T[] = [
     role: "Registered nurse",
     amount: "$22,150",
     reduced: "49%",
-    body: "What I noticed first was how human everyone was. No judgement. They explained every fee, every trade-off — even when an option wasn't in their favor. I trust them more than I've ever trusted any financial company.",
+    body: "What I noticed first was how human everyone was. No judgement. They explained every fee, every trade-off - even when an option wasn't in their favor. I trust them more than I've ever trusted any financial company.",
     initials: "PA",
     accent: "from-gold-glow/40 via-emerald-glow/20 to-transparent",
   },
@@ -51,7 +51,7 @@ const testimonials: T[] = [
     role: "Logistics manager",
     amount: "$67,800",
     reduced: "55%",
-    body: "I had six creditors and a panic attack every time my phone buzzed. The DebtCares dashboard turned chaos into a single number — one payment, one timeline, one team. Eighteen months later I'm closing on a townhouse.",
+    body: "I had six creditors and a panic attack every time my phone buzzed. The DebtCares dashboard turned chaos into a single number - one payment, one timeline, one team. Eighteen months later I'm closing on a townhouse.",
     initials: "MB",
     accent: "from-emerald-glow/40 via-gold-glow/20 to-transparent",
   },
@@ -70,27 +70,27 @@ export default function Testimonials() {
   const t = testimonials[active];
 
   return (
-    <section className="relative py-20 sm:py-28 md:py-36 overflow-hidden">
+    <section className="relative py-8 lg:py-10 overflow-hidden">
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
         <div className="absolute left-1/2 top-1/2 h-[700px] w-[700px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-emerald-glow/[0.05] blur-3xl" />
       </div>
 
-      <div className="mx-auto max-w-7xl px-5 lg:px-8">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
           <div className="lg:col-span-5" data-reveal>
             <div className="inline-flex items-center gap-2 rounded-full glass px-3 py-1.5 text-xs text-ink-dim ring-1 ring-[#0a1230]/5">
               <span className="h-1.5 w-1.5 rounded-full bg-emerald-glow" /> Stories from clients
             </div>
-            <h2 className="h-display mt-6 text-balance text-3xl sm:text-4xl md:text-6xl">
+            <h2 className="h-display mt-4 text-balance text-3xl sm:text-4xl md:text-6xl">
               The kind of relief{" "}
               <span className="gradient-text">you can feel.</span>
             </h2>
-            <p className="mt-6 text-lg leading-relaxed text-ink-dim">
+            <p className="mt-5 text-lg leading-relaxed text-ink-dim">
               Every name on this page is a real person who once stood exactly
-              where you do now. Their outcomes aren't promises — but they are
+              where you do now. Their outcomes aren't promises - but they are
               possible.
             </p>
-            <div className="mt-8 flex items-center gap-3">
+            <div className="mt-6 flex items-center gap-3">
               <div className="flex">
                 {[0, 1, 2, 3, 4].map((i) => (
                   <Star key={i} width={16} height={16} className="text-gold-glow" />

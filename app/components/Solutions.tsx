@@ -5,7 +5,7 @@ const solutions = [
     icon: Scale,
     name: "Debt Settlement",
     tag: "Most popular",
-    body: "Negotiate balances down — often by 40-60% — through validated, attorney-reviewed offers tailored to each creditor.",
+    body: "Negotiate balances down - often by 40-60% - through validated, attorney-reviewed offers tailored to each creditor.",
     bullets: ["Hardship analysis", "Creditor-by-creditor strategy", "No upfront fees"],
   },
   {
@@ -40,34 +40,34 @@ const solutions = [
     icon: Refresh,
     name: "Bankruptcy Alternatives",
     tag: "9 in 10 avoid Ch.7",
-    body: "Reach the same financial reset as bankruptcy — without the long-term credit damage or court process.",
+    body: "Reach the same financial reset as bankruptcy - without the long-term credit damage or court process.",
     bullets: ["Side-by-side analysis", "Attorney consult included", "Transparent trade-offs"],
   },
 ];
 
 export default function Solutions() {
   return (
-    <section id="solutions" className="relative py-20 sm:py-28 md:py-36">
+    <section id="solutions" className="relative py-10 lg:py-12">
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10 dot-backdrop opacity-40 mask-radial" />
 
-      <div className="mx-auto max-w-7xl px-5 lg:px-8">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col items-start justify-between gap-8 md:flex-row md:items-end">
           <div className="max-w-2xl" data-reveal>
             <div className="inline-flex items-center gap-2 rounded-full glass px-3 py-1.5 text-xs text-ink-dim ring-1 ring-[#0a1230]/5">
               <span className="h-1.5 w-1.5 rounded-full bg-emerald-glow" /> Smart solutions
             </div>
-            <h2 className="h-display mt-6 text-3xl sm:text-4xl md:text-6xl text-balance">
+            <h2 className="h-display mt-4 text-3xl sm:text-4xl md:text-6xl text-balance">
               One platform.{" "}
               <span className="gradient-text">Six paths to freedom.</span>
             </h2>
           </div>
           <p className="max-w-md text-base leading-relaxed text-ink-dim" data-reveal data-reveal-delay="100">
             Every situation is different. Your DebtCares specialist combines the
-            right mix of strategies — there is no one-size-fits-all.
+            right mix of strategies - there is no one-size-fits-all.
           </p>
         </div>
 
-        <div className="mt-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div className="mt-10 lg:mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
           {solutions.map((s, i) => {
             const Icon = s.icon;
             return (
